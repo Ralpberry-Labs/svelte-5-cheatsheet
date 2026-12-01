@@ -1,0 +1,5 @@
+{
+  "description": "Svelte 5 cheat sheet with runes ($state, $derived, $effect, $props), events, bindings, snippets, attachments, shared state, transitions, async boundaries, a Svelte 4 migration table and SvelteKit 3 basics: routing, load, form actions, env vars.",
+  "topics": ["svelte", "svelte5", "sveltekit", "svelte-runes", "cheatsheet", "javascript", "typescript", "frontend", "web-development", "reactivity", "svelte-tutorial", "reference"],
+  "pages": true
+}
